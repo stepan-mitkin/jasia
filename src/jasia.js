@@ -665,13 +665,16 @@ function findReads(parent, property, node, astContext) {
     }
 }
 function findTriggers(context, method) {
-    var dependants, dependencies, procName, producer, reads, variable;
+    var dependants, dependencies, procName, producer, ptype, reads, variable;
     dependants = {};
     for (variable of method.writes) {
         reads = context.varReads[variable];
         if (reads) {
             for (procName of reads) {
-                dependants[procName] = true;
+                ptype = context.procs[procName].type;
+                if (ptype === 'trigger') {
+                    dependants[procName] = true;
+                }
             }
         }
     }

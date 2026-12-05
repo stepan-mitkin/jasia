@@ -48,7 +48,7 @@
         },
         "9": {
             "type": "loopbegin",
-            "one": "10",
+            "one": "23",
             "content": "procName; reads"
         },
         "10": {
@@ -102,6 +102,18 @@
             "type": "action",
             "one": "13",
             "content": "method.dependencies = getSortedKeys(\n    dependencies\n)"
+        },
+        "23": {
+            "type": "action",
+            "one": "24",
+            "content": "ptype = context.procs[procName].type"
+        },
+        "24": {
+            "type": "question",
+            "one": "10",
+            "two": "8",
+            "flag1": 1,
+            "content": "ptype === \"trigger\""
         }
     }
 }

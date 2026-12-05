@@ -127,16 +127,14 @@
         "type": "method",
         "name": "render",
         "isAsync": false,
-        "dependants": [
-          "setText"
-        ],
+        "dependants": [],
         "dependencies": [],
         "reads": [],
         "writes": [
           "container"
         ],
         "readWrites": [],
-        "rank": 1
+        "rank": 2
       },
       {
         "type": "method",
@@ -151,7 +149,7 @@
         ],
         "writes": [],
         "readWrites": [],
-        "rank": 2
+        "rank": 1
       }
     ],
     "triggers": [],
@@ -176,16 +174,14 @@
         "type": "method",
         "name": "render",
         "isAsync": false,
-        "dependants": [
-          "setItems"
-        ],
+        "dependants": [],
         "dependencies": [],
         "reads": [],
         "writes": [
           "container"
         ],
         "readWrites": [],
-        "rank": 4
+        "rank": 5
       },
       {
         "type": "method",
@@ -200,7 +196,7 @@
         ],
         "writes": [],
         "readWrites": [],
-        "rank": 5
+        "rank": 4
       },
       {
         "type": "method",
@@ -254,16 +250,14 @@
         "type": "method",
         "name": "ctr",
         "isAsync": false,
-        "dependants": [
-          "render"
-        ],
+        "dependants": [],
         "dependencies": [],
         "reads": [],
         "writes": [
           "data"
         ],
         "readWrites": [],
-        "rank": 1
+        "rank": 2
       },
       {
         "type": "method",
@@ -280,7 +274,7 @@
         ],
         "writes": [],
         "readWrites": [],
-        "rank": 2
+        "rank": 1
       }
     ],
     "triggers": [],
