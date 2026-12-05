@@ -41,30 +41,13 @@
         },
         "6": {
             "type": "rounded",
-            "left": 170,
+            "left": 0,
             "top": 140,
             "width": 90,
             "height": 50,
             "content": "setText",
             "zIndex": 7,
             "aux": 10
-        },
-        "7": {
-            "type": "rectangle",
-            "left": 0,
-            "top": 140,
-            "width": 110,
-            "height": 50,
-            "content": "container",
-            "zIndex": 8
-        },
-        "9": {
-            "type": "connection",
-            "begin": "7",
-            "end": "6",
-            "role": "horizontal",
-            "style": "{\"headStyle\":\"arrow\"}",
-            "zIndex": 10
         }
     }
 }

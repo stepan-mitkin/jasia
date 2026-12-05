@@ -41,47 +41,13 @@
         },
         "6": {
             "type": "rounded",
-            "left": 160,
+            "left": 0,
             "top": 140,
             "width": 80,
             "height": 50,
             "content": "render",
             "zIndex": 7,
             "aux": 10
-        },
-        "7": {
-            "type": "rectangle",
-            "left": 0,
-            "top": 140,
-            "width": 100,
-            "height": 50,
-            "content": "children",
-            "zIndex": 8
-        },
-        "8": {
-            "type": "rectangle",
-            "left": 0,
-            "top": 210,
-            "width": 100,
-            "height": 50,
-            "content": "data",
-            "zIndex": 9
-        },
-        "10": {
-            "type": "connection",
-            "begin": "7",
-            "end": "6",
-            "role": "horizontal",
-            "style": "{\"headStyle\":\"arrow\"}",
-            "zIndex": 11
-        },
-        "12": {
-            "type": "connection",
-            "begin": "8",
-            "end": "6",
-            "role": "horizontal",
-            "style": "{\"headStyle\":\"arrow\"}",
-            "zIndex": 13
         }
     }
 }

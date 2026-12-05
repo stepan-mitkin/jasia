@@ -916,7 +916,7 @@ function renderFunction(context, items, name, left, top) {
     funId = addRectItem(items, 'rounded', left, top, calculateItemWidth(name), iconHeight, name);
     funItem = items[funId];
     funItem.aux = 10;
-    if (!(proc.reads.length === 0)) {
+    if (!(proc.reads.length === 0 || proc.type === 'method')) {
         depInfo = renderDependencies(items, proc.reads, left, top);
         for (depId of depInfo.ids) {
             addArrow(items, depId, funId);
