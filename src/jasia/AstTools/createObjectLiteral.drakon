@@ -1,0 +1,108 @@
+{
+    "keywords": {
+        "function": false,
+        "machine": false,
+        "async": false,
+        "export": false,
+        "algoprop": false,
+        "lazy": false
+    },
+    "params": "obj",
+    "type": "drakon",
+    "items": {
+        "1": {
+            "type": "end"
+        },
+        "2": {
+            "type": "branch",
+            "branchId": 0,
+            "one": "9"
+        },
+        "3": {
+            "type": "action",
+            "one": "6",
+            "content": "result = createObjectExpression()"
+        },
+        "4": {
+            "type": "action",
+            "one": "1",
+            "content": "return result"
+        },
+        "5": {
+            "type": "loopend",
+            "one": "4",
+            "content": ""
+        },
+        "6": {
+            "type": "loopbegin",
+            "one": "7",
+            "content": "key, value; obj"
+        },
+        "7": {
+            "type": "action",
+            "one": "8",
+            "content": "valueAst = createObjectLiteral(value)"
+        },
+        "8": {
+            "type": "action",
+            "one": "5",
+            "content": "result.properties.push(\n    createProperty(key, valueAst)\n)"
+        },
+        "9": {
+            "type": "question",
+            "one": "18",
+            "two": "10",
+            "flag1": 1,
+            "content": " typeof obj === \"object\""
+        },
+        "10": {
+            "type": "action",
+            "one": "1",
+            "content": "return createLiteral(obj)"
+        },
+        "11": {
+            "type": "question",
+            "one": "3",
+            "two": "12",
+            "flag1": 0,
+            "content": "Array.isArray(obj)"
+        },
+        "12": {
+            "type": "action",
+            "one": "15",
+            "content": "arr = createArray()"
+        },
+        "13": {
+            "type": "action",
+            "one": "1",
+            "content": "return arr"
+        },
+        "14": {
+            "type": "loopend",
+            "one": "13",
+            "content": ""
+        },
+        "15": {
+            "type": "loopbegin",
+            "one": "16",
+            "content": "item; obj"
+        },
+        "16": {
+            "type": "action",
+            "one": "17",
+            "content": "valueAst = createObjectLiteral(value)"
+        },
+        "17": {
+            "type": "action",
+            "one": "14",
+            "content": "arr.elements.push(valueAst)"
+        },
+        "18": {
+            "type": "question",
+            "one": "11",
+            "two": "10",
+            "flag1": 1,
+            "content": "obj"
+        }
+    }
+}

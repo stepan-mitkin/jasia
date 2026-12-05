@@ -1,0 +1,48 @@
+{
+    "keywords": {
+        "function": false,
+        "machine": false,
+        "async": false,
+        "export": false,
+        "algoprop": false,
+        "lazy": false
+    },
+    "params": "context\nctr\ncls",
+    "type": "drakon",
+    "items": {
+        "1": {
+            "type": "end"
+        },
+        "2": {
+            "type": "branch",
+            "branchId": 0,
+            "one": "3",
+            "content": ""
+        },
+        "3": {
+            "type": "action",
+            "one": "5",
+            "content": "args = getParams(ctr)"
+        },
+        "4": {
+            "type": "loopend",
+            "one": "1",
+            "content": ""
+        },
+        "5": {
+            "type": "loopbegin",
+            "one": "27",
+            "content": "arg; args"
+        },
+        "6": {
+            "type": "action",
+            "one": "4",
+            "content": "context.variables[arg] = true"
+        },
+        "27": {
+            "type": "action",
+            "one": "6",
+            "content": "cls.params.push(createIdentifier(arg))"
+        }
+    }
+}

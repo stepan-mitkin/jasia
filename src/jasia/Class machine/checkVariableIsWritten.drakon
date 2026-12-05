@@ -1,0 +1,89 @@
+{
+    "keywords": {
+        "function": false,
+        "machine": false,
+        "async": false,
+        "export": false,
+        "algoprop": false,
+        "lazy": false
+    },
+    "params": "context\nmanifest\nvariable",
+    "type": "drakon",
+    "items": {
+        "1": {
+            "type": "end"
+        },
+        "2": {
+            "type": "branch",
+            "branchId": 0,
+            "one": "4"
+        },
+        "3": {
+            "type": "action",
+            "one": "1",
+            "content": "return true"
+        },
+        "4": {
+            "type": "question",
+            "one": "3",
+            "two": "9",
+            "flag1": 1,
+            "content": "context.varWrites[variable]"
+        },
+        "5": {
+            "type": "question",
+            "one": "7",
+            "two": "10",
+            "flag1": 1,
+            "content": "manifest.children"
+        },
+        "7": {
+            "type": "action",
+            "one": "1",
+            "content": "return true"
+        },
+        "9": {
+            "type": "question",
+            "one": "5",
+            "two": "10",
+            "flag1": 1,
+            "content": "variable === \"children\""
+        },
+        "10": {
+            "type": "question",
+            "one": "11",
+            "two": "14",
+            "flag1": 1,
+            "content": "manifest.events"
+        },
+        "11": {
+            "type": "question",
+            "one": "13",
+            "two": "14",
+            "flag1": 0,
+            "content": "manifest.events.indexOf(variable) === -1"
+        },
+        "13": {
+            "type": "action",
+            "one": "1",
+            "content": "return true"
+        },
+        "14": {
+            "type": "question",
+            "one": "16",
+            "two": "15",
+            "flag1": 0,
+            "content": "manifest.named.indexOf(variable) === -1"
+        },
+        "15": {
+            "type": "action",
+            "one": "1",
+            "content": "return false"
+        },
+        "16": {
+            "type": "action",
+            "one": "1",
+            "content": "return true"
+        }
+    }
+}

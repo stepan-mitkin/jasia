@@ -1,0 +1,296 @@
+[
+  {
+    "name": "Distance",
+    "variables": [
+      "distance",
+      "x1",
+      "x2",
+      "y1",
+      "y2"
+    ],
+    "methods": [
+      {
+        "type": "method",
+        "name": "calculateDistance",
+        "isAsync": false,
+        "dependants": [
+          "chooseLineType",
+          "printResult"
+        ],
+        "dependencies": [],
+        "reads": [],
+        "writes": [
+          "x1",
+          "x2",
+          "y1",
+          "y2"
+        ],
+        "readWrites": [],
+        "rank": 2
+      }
+    ],
+    "triggers": [
+      {
+        "type": "trigger",
+        "name": "chooseLineType",
+        "isAsync": false,
+        "dependants": [
+          "printResult"
+        ],
+        "dependencies": [
+          "calculateDistance"
+        ],
+        "reads": [
+          "x1",
+          "x2",
+          "y1",
+          "y2"
+        ],
+        "writes": [
+          "distance"
+        ],
+        "readWrites": [],
+        "rank": 3
+      },
+      {
+        "type": "trigger",
+        "name": "printResult",
+        "isAsync": false,
+        "dependants": [],
+        "dependencies": [
+          "calculateDistance",
+          "chooseLineType"
+        ],
+        "reads": [
+          "distance",
+          "x1",
+          "x2",
+          "y1",
+          "y2"
+        ],
+        "writes": [],
+        "readWrites": [],
+        "rank": 4
+      }
+    ],
+    "callGraph": {
+      "reportShortcut": [
+        "chooseLineType"
+      ]
+    },
+    "varReads": {
+      "x1": [
+        "chooseLineType",
+        "printResult"
+      ],
+      "x2": [
+        "chooseLineType",
+        "printResult"
+      ],
+      "y1": [
+        "chooseLineType",
+        "printResult"
+      ],
+      "y2": [
+        "chooseLineType",
+        "printResult"
+      ],
+      "distance": [
+        "printResult"
+      ]
+    },
+    "varWrites": {
+      "x1": "calculateDistance",
+      "x2": "calculateDistance",
+      "y1": "calculateDistance",
+      "y2": "calculateDistance",
+      "distance": "chooseLineType"
+    }
+  },
+  {
+    "name": "Shorthand",
+    "variables": [
+      "bar",
+      "foo",
+      "moo",
+      "url"
+    ],
+    "methods": [
+      {
+        "type": "method",
+        "name": "ctr",
+        "isAsync": false,
+        "dependants": [
+          "calculateFoo",
+          "fetchBar"
+        ],
+        "dependencies": [],
+        "reads": [],
+        "writes": [
+          "moo",
+          "url"
+        ],
+        "readWrites": [],
+        "rank": 2
+      }
+    ],
+    "triggers": [
+      {
+        "type": "trigger",
+        "name": "calculateFoo",
+        "isAsync": false,
+        "dependants": [],
+        "dependencies": [
+          "ctr",
+          "fetchBar"
+        ],
+        "reads": [
+          "bar",
+          "moo"
+        ],
+        "writes": [
+          "foo"
+        ],
+        "readWrites": [],
+        "rank": 4
+      },
+      {
+        "type": "trigger",
+        "name": "fetchBar",
+        "isAsync": true,
+        "dependants": [
+          "calculateFoo"
+        ],
+        "dependencies": [
+          "ctr"
+        ],
+        "reads": [
+          "url"
+        ],
+        "writes": [
+          "bar"
+        ],
+        "readWrites": [],
+        "rank": 3
+      }
+    ],
+    "callGraph": {
+      "pause": [
+        "fetchBar"
+      ],
+      "setTimeout": [
+        "pause"
+      ]
+    },
+    "varReads": {
+      "bar": [
+        "calculateFoo"
+      ],
+      "moo": [
+        "calculateFoo"
+      ],
+      "url": [
+        "fetchBar"
+      ]
+    },
+    "varWrites": {
+      "foo": "calculateFoo",
+      "moo": "ctr",
+      "url": "ctr",
+      "bar": "fetchBar"
+    }
+  },
+  {
+    "name": "Simple",
+    "variables": [
+      "bar",
+      "foo",
+      "moo",
+      "url"
+    ],
+    "methods": [
+      {
+        "type": "method",
+        "name": "runMe",
+        "isAsync": false,
+        "dependants": [
+          "calculateFoo",
+          "fetchBar"
+        ],
+        "dependencies": [],
+        "reads": [],
+        "writes": [
+          "moo",
+          "url"
+        ],
+        "readWrites": [],
+        "rank": 1
+      }
+    ],
+    "triggers": [
+      {
+        "type": "trigger",
+        "name": "calculateFoo",
+        "isAsync": false,
+        "dependants": [],
+        "dependencies": [
+          "fetchBar",
+          "runMe"
+        ],
+        "reads": [
+          "bar",
+          "moo"
+        ],
+        "writes": [
+          "foo"
+        ],
+        "readWrites": [],
+        "rank": 4
+      },
+      {
+        "type": "trigger",
+        "name": "fetchBar",
+        "isAsync": true,
+        "dependants": [
+          "calculateFoo"
+        ],
+        "dependencies": [
+          "runMe"
+        ],
+        "reads": [
+          "url"
+        ],
+        "writes": [
+          "bar"
+        ],
+        "readWrites": [],
+        "rank": 3
+      }
+    ],
+    "callGraph": {
+      "pause": [
+        "fetchBar"
+      ],
+      "setTimeout": [
+        "pause"
+      ]
+    },
+    "varReads": {
+      "bar": [
+        "calculateFoo"
+      ],
+      "moo": [
+        "calculateFoo"
+      ],
+      "url": [
+        "fetchBar"
+      ]
+    },
+    "varWrites": {
+      "foo": "calculateFoo",
+      "bar": "fetchBar",
+      "moo": "runMe",
+      "url": "runMe"
+    }
+  }
+]

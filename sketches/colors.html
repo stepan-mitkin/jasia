@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colors|A Jacy demo</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            padding: 20px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: #f2f2f2;
+            color: #000;
+
+            font-family: Arial, sans-serif;
+        }
+
+        .content {
+            width: 100%;
+            max-width: 720px;
+
+            padding: 40px;
+
+            background: #fff;
+            border-radius: 16px;
+        }
+
+        h1 {
+            margin: 0 0 32px;
+            font-size: 30px;
+            line-height: 1.25;
+        }
+
+        p {
+            margin: 0 0 24px;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        a {
+            color: #000;
+            text-decoration: underline;
+        }
+
+        #main {
+            width: calc(100vw - 40px);
+            height: calc(100vh - 40px);
+            position: relative;
+        }
+
+        .list-item {
+            cursor: pointer;
+            user-select: none;
+            color: black;
+            background-color: white;
+        }
+
+        .list-item:hover {
+            color: black;
+            background-color: wheat;
+        }        
+
+        .active-list-item {
+            cursor: pointer;
+            user-select: none;
+            color: white;
+            background-color: darkblue;
+        }  
+        
+        .active-list-item:hover {
+            color: wheat;
+            background-color: darkblue;
+        }         
+
+    </style>
+</head>
+
+<body>
+    <div id="main">
+    </div>
+    <script src="htmlutils.js"></script>
+    <script src="colors.js"></script>
+    <script src="example05runtime.js"></script>
+    <script src="colorsmain.js"></script>
+</body>
+</html>

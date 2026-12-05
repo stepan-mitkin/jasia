@@ -1,0 +1,97 @@
+{
+    "name": "Header",
+    "type": "free",
+    "items": {
+        "1": {
+            "type": "text",
+            "left": 0,
+            "top": 0,
+            "width": 80,
+            "height": 50,
+            "content": "Header",
+            "zIndex": 2,
+            "style": "{\"font\":\"bold 20px Arimo\"}"
+        },
+        "2": {
+            "type": "rounded",
+            "left": 0,
+            "top": 70,
+            "width": 80,
+            "height": 50,
+            "content": "render",
+            "zIndex": 3,
+            "aux": 10
+        },
+        "3": {
+            "type": "rectangle",
+            "left": 140,
+            "top": 70,
+            "width": 110,
+            "height": 50,
+            "content": "container",
+            "zIndex": 4
+        },
+        "5": {
+            "type": "connection",
+            "begin": "2",
+            "end": "3",
+            "role": "horizontal",
+            "style": "{\"headStyle\":\"arrow\"}",
+            "zIndex": 6
+        },
+        "6": {
+            "type": "rounded",
+            "left": 450,
+            "top": 70,
+            "width": 90,
+            "height": 50,
+            "content": "setText",
+            "zIndex": 7,
+            "aux": 10
+        },
+        "7": {
+            "type": "rectangle",
+            "left": 280,
+            "top": 70,
+            "width": 110,
+            "height": 50,
+            "content": "container",
+            "zIndex": 8
+        },
+        "9": {
+            "type": "connection",
+            "begin": "7",
+            "end": "6",
+            "role": "horizontal",
+            "style": "{\"headStyle\":\"arrow\"}",
+            "zIndex": 10
+        },
+        "10": {
+            "type": "rounded",
+            "left": 170,
+            "top": 140,
+            "width": 90,
+            "height": 50,
+            "content": "setText",
+            "zIndex": 11,
+            "aux": 10
+        },
+        "11": {
+            "type": "rectangle",
+            "left": 0,
+            "top": 140,
+            "width": 110,
+            "height": 50,
+            "content": "container",
+            "zIndex": 12
+        },
+        "13": {
+            "type": "connection",
+            "begin": "11",
+            "end": "10",
+            "role": "horizontal",
+            "style": "{\"headStyle\":\"arrow\"}",
+            "zIndex": 14
+        }
+    }
+}

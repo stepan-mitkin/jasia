@@ -1,0 +1,86 @@
+{
+    "keywords": {
+        "function": false,
+        "machine": false,
+        "async": false,
+        "export": false,
+        "algoprop": false,
+        "lazy": false
+    },
+    "params": "manifest\noutput",
+    "type": "drakon",
+    "items": {
+        "1": {
+            "type": "end"
+        },
+        "2": {
+            "type": "branch",
+            "branchId": 0,
+            "one": "4",
+            "content": ""
+        },
+        "4": {
+            "type": "question",
+            "one": "7",
+            "two": "1",
+            "flag1": 1,
+            "content": "manifest.children"
+        },
+        "6": {
+            "type": "loopend",
+            "one": "1",
+            "content": ""
+        },
+        "7": {
+            "type": "loopbegin",
+            "one": "14",
+            "content": "child; manifest.children"
+        },
+        "8": {
+            "type": "question",
+            "one": "10",
+            "two": "13",
+            "flag1": 1,
+            "content": "child.events"
+        },
+        "9": {
+            "type": "loopend",
+            "one": "13",
+            "content": ""
+        },
+        "10": {
+            "type": "loopbegin",
+            "one": "11",
+            "content": "event, handler; child.events"
+        },
+        "11": {
+            "type": "question",
+            "one": "12",
+            "two": "9",
+            "flag1": 1,
+            "content": "output.methods.indexOf(handler) === -1"
+        },
+        "12": {
+            "type": "action",
+            "one": "9",
+            "content": "output.methods.push(handler)"
+        },
+        "13": {
+            "type": "action",
+            "one": "6",
+            "content": "findMethodsFromEvents(child, output)"
+        },
+        "14": {
+            "type": "question",
+            "one": "15",
+            "two": "8",
+            "flag1": 1,
+            "content": "child.name"
+        },
+        "15": {
+            "type": "action",
+            "one": "8",
+            "content": "output.named.push(child.name)"
+        }
+    }
+}

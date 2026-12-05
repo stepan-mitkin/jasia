@@ -1,0 +1,42 @@
+{
+    "keywords": {
+        "function": true
+    },
+    "params": "context\nclsBody",
+    "type": "drakon",
+    "items": {
+        "1": {
+            "type": "end"
+        },
+        "2": {
+            "type": "branch",
+            "branchId": 0,
+            "one": "3"
+        },
+        "3": {
+            "type": "action",
+            "one": "5",
+            "content": "names = getSortedKeys(context.functions)"
+        },
+        "4": {
+            "type": "loopend",
+            "one": "1",
+            "content": ""
+        },
+        "5": {
+            "type": "loopbegin",
+            "one": "6",
+            "content": "name; names"
+        },
+        "6": {
+            "type": "action",
+            "one": "7",
+            "content": "fun = context.functions[name]"
+        },
+        "7": {
+            "type": "action",
+            "one": "4",
+            "content": "clsBody.push(fun)"
+        }
+    }
+}

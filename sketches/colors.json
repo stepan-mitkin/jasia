@@ -1,0 +1,300 @@
+[
+  {
+    "name": "ColorView",
+    "variables": [],
+    "methods": [
+      {
+        "type": "method",
+        "name": "render",
+        "isAsync": false,
+        "dependants": [],
+        "dependencies": [],
+        "reads": [],
+        "writes": [],
+        "readWrites": [],
+        "rank": 2
+      },
+      {
+        "type": "method",
+        "name": "setColor",
+        "isAsync": false,
+        "dependants": [],
+        "dependencies": [],
+        "reads": [],
+        "writes": [],
+        "readWrites": [],
+        "rank": 1
+      }
+    ],
+    "triggers": [],
+    "callGraph": {},
+    "varReads": {},
+    "varWrites": {}
+  },
+  {
+    "name": "ColorsApp",
+    "variables": [
+      "children",
+      "colors",
+      "container",
+      "top",
+      "view"
+    ],
+    "methods": [
+      {
+        "type": "method",
+        "name": "render",
+        "isAsync": false,
+        "dependants": [],
+        "dependencies": [
+          "undefined"
+        ],
+        "reads": [
+          "children"
+        ],
+        "writes": [
+          "container"
+        ],
+        "readWrites": [],
+        "rank": 4
+      },
+      {
+        "type": "method",
+        "name": "init",
+        "isAsync": false,
+        "dependants": [],
+        "dependencies": [
+          "undefined"
+        ],
+        "reads": [
+          "colors",
+          "top"
+        ],
+        "writes": [],
+        "readWrites": [],
+        "rank": 3
+      },
+      {
+        "type": "method",
+        "name": "onColorItemClick",
+        "isAsync": false,
+        "dependants": [],
+        "dependencies": [
+          "undefined"
+        ],
+        "reads": [
+          "view"
+        ],
+        "writes": [],
+        "readWrites": [],
+        "rank": 2
+      }
+    ],
+    "triggers": [],
+    "callGraph": {
+      "generateColorItems": [
+        "init"
+      ],
+      "onColorItemClick": [
+        "init"
+      ]
+    },
+    "varReads": {
+      "children": [
+        "render"
+      ],
+      "colors": [
+        "init"
+      ],
+      "top": [
+        "init"
+      ],
+      "view": [
+        "onColorItemClick"
+      ]
+    },
+    "varWrites": {
+      "container": "render"
+    }
+  },
+  {
+    "name": "Header",
+    "variables": [
+      "container"
+    ],
+    "methods": [
+      {
+        "type": "method",
+        "name": "render",
+        "isAsync": false,
+        "dependants": [
+          "setText"
+        ],
+        "dependencies": [],
+        "reads": [],
+        "writes": [
+          "container"
+        ],
+        "readWrites": [],
+        "rank": 1
+      },
+      {
+        "type": "method",
+        "name": "setText",
+        "isAsync": false,
+        "dependants": [],
+        "dependencies": [
+          "render"
+        ],
+        "reads": [
+          "container"
+        ],
+        "writes": [],
+        "readWrites": [],
+        "rank": 2
+      }
+    ],
+    "triggers": [],
+    "callGraph": {},
+    "varReads": {
+      "container": [
+        "setText"
+      ]
+    },
+    "varWrites": {
+      "container": "render"
+    }
+  },
+  {
+    "name": "List",
+    "variables": [
+      "container",
+      "onItemClick"
+    ],
+    "methods": [
+      {
+        "type": "method",
+        "name": "render",
+        "isAsync": false,
+        "dependants": [
+          "setItems"
+        ],
+        "dependencies": [],
+        "reads": [],
+        "writes": [
+          "container"
+        ],
+        "readWrites": [],
+        "rank": 4
+      },
+      {
+        "type": "method",
+        "name": "setItems",
+        "isAsync": false,
+        "dependants": [],
+        "dependencies": [
+          "render"
+        ],
+        "reads": [
+          "container"
+        ],
+        "writes": [],
+        "readWrites": [],
+        "rank": 5
+      },
+      {
+        "type": "method",
+        "name": "clickItem",
+        "isAsync": false,
+        "dependants": [],
+        "dependencies": [
+          "undefined"
+        ],
+        "reads": [
+          "onItemClick"
+        ],
+        "writes": [],
+        "readWrites": [],
+        "rank": 1
+      }
+    ],
+    "triggers": [],
+    "callGraph": {
+      "createItem": [
+        "setItems"
+      ],
+      "highlightItem": [
+        "setItems",
+        "clickItem"
+      ],
+      "clickItem": [
+        "createItem"
+      ]
+    },
+    "varReads": {
+      "container": [
+        "setItems"
+      ],
+      "onItemClick": [
+        "clickItem"
+      ]
+    },
+    "varWrites": {
+      "container": "render"
+    }
+  },
+  {
+    "name": "ThreePanels",
+    "variables": [
+      "children",
+      "data"
+    ],
+    "methods": [
+      {
+        "type": "method",
+        "name": "ctr",
+        "isAsync": false,
+        "dependants": [
+          "render"
+        ],
+        "dependencies": [],
+        "reads": [],
+        "writes": [
+          "data"
+        ],
+        "readWrites": [],
+        "rank": 1
+      },
+      {
+        "type": "method",
+        "name": "render",
+        "isAsync": false,
+        "dependants": [],
+        "dependencies": [
+          "ctr",
+          "undefined"
+        ],
+        "reads": [
+          "children",
+          "data"
+        ],
+        "writes": [],
+        "readWrites": [],
+        "rank": 2
+      }
+    ],
+    "triggers": [],
+    "callGraph": {},
+    "varReads": {
+      "children": [
+        "render"
+      ],
+      "data": [
+        "render"
+      ]
+    },
+    "varWrites": {
+      "data": "ctr"
+    }
+  }
+]

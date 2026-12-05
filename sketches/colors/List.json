@@ -1,0 +1,13 @@
+{
+    "methods": [
+        "render",
+        "setItems",
+        "clickItem"
+    ],
+    "events": [
+        "onItemClick"
+    ],
+    "imports": [
+        "html"
+    ]    
+}

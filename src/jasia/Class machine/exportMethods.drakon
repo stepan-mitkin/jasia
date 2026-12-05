@@ -1,0 +1,50 @@
+{
+    "keywords": {
+        "function": false,
+        "machine": false,
+        "async": false,
+        "export": false,
+        "algoprop": false,
+        "lazy": false
+    },
+    "params": "context\nbody",
+    "type": "drakon",
+    "items": {
+        "1": {
+            "type": "end"
+        },
+        "2": {
+            "type": "branch",
+            "branchId": 0,
+            "one": "3"
+        },
+        "3": {
+            "type": "action",
+            "one": "4",
+            "content": "names = context.methods.map(\n    method => method.name\n)"
+        },
+        "4": {
+            "type": "action",
+            "one": "9",
+            "content": "names.sort()"
+        },
+        "8": {
+            "type": "loopend",
+            "one": "1",
+            "two": "",
+            "content": ""
+        },
+        "9": {
+            "type": "loopbegin",
+            "one": "12",
+            "two": "",
+            "content": "name; names"
+        },
+        "12": {
+            "type": "action",
+            "one": "8",
+            "two": "",
+            "content": "body.push(\n    createAssignment(\n        createSelfie(name),\n        createIdentifier(name)\n    )\n)"
+        }
+    }
+}

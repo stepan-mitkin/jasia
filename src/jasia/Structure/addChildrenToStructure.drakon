@@ -1,0 +1,118 @@
+{
+    "keywords": {
+        "function": false,
+        "machine": false,
+        "async": false,
+        "export": false,
+        "algoprop": false,
+        "lazy": false
+    },
+    "params": "context\nnode\nselfName",
+    "type": "drakon",
+    "items": {
+        "1": {
+            "type": "end"
+        },
+        "2": {
+            "type": "branch",
+            "branchId": 0,
+            "one": "5"
+        },
+        "5": {
+            "type": "question",
+            "one": "16",
+            "two": "1",
+            "flag1": 1,
+            "content": "node.children"
+        },
+        "6": {
+            "type": "loopend",
+            "one": "1",
+            "two": "",
+            "content": ""
+        },
+        "7": {
+            "type": "loopbegin",
+            "one": "12",
+            "two": "",
+            "content": "child; node.children"
+        },
+        "9": {
+            "type": "action",
+            "one": "6",
+            "two": "",
+            "content": "addChildrenToStructure(\n    context,\n    child,\n    varName\n)"
+        },
+        "11": {
+            "type": "action",
+            "one": "18",
+            "content": "context.output.push(\n    createDeclaration(\n        varName,\n        createCallExp(\n            createIdentifier(child.type),\n            args\n        )\n    )\n)"
+        },
+        "12": {
+            "type": "action",
+            "one": "13",
+            "content": "varName = makeChildVar(context)"
+        },
+        "13": {
+            "type": "question",
+            "one": "15",
+            "two": "14",
+            "flag1": 1,
+            "content": "child.data"
+        },
+        "14": {
+            "type": "action",
+            "one": "11",
+            "content": "args = []"
+        },
+        "15": {
+            "type": "action",
+            "one": "11",
+            "content": "args = [createObjectLiteral(child.data)]"
+        },
+        "16": {
+            "type": "action",
+            "one": "7",
+            "content": "context.output.push(\n    createAssignment(\n        createMember(\n            selfName,\n            \"children\"\n        ),\n        createArray()\n    )\n)"
+        },
+        "18": {
+            "type": "action",
+            "one": "19",
+            "content": "context.output.push(\n    createCall(\n        createMemberExpression(\n            createMember(\n                selfName,\n                \"children\"\n            ),\n            createIdentifier(\"push\")\n        ),\n        [createIdentifier(varName)]\n    )\n)"
+        },
+        "19": {
+            "type": "question",
+            "one": "21",
+            "two": "22",
+            "flag1": 1,
+            "content": "child.name"
+        },
+        "21": {
+            "type": "action",
+            "one": "22",
+            "content": "context.output.push(\n    createAssignment(\n        createMember(\"self\", child.name),\n        createIdentifier(varName)\n    )\n)"
+        },
+        "22": {
+            "type": "question",
+            "one": "24",
+            "two": "9",
+            "flag1": 1,
+            "content": "child.events"
+        },
+        "23": {
+            "type": "loopend",
+            "one": "9",
+            "content": ""
+        },
+        "24": {
+            "type": "loopbegin",
+            "one": "25",
+            "content": "event, handler; child.events"
+        },
+        "25": {
+            "type": "action",
+            "one": "23",
+            "content": "context.output.push(\n    createAssignment(\n        createMember(varName, event),\n        createIdentifier(handler)\n    )\n)"
+        }
+    }
+}

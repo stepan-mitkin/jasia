@@ -1,0 +1,5 @@
+#!/bin/bash
+
+node src/main.js sketches/demo --output sketches/demo.js --model sketches/demo.json --diagrams diagrams --format commonjs
+node src/main.js sketches/colors --output sketches/colors.js --model sketches/colors.json --diagrams diagrams
+node sketches/rundemo.js

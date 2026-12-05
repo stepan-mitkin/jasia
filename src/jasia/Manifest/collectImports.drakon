@@ -1,0 +1,64 @@
+{
+    "keywords": {
+        "function": true
+    },
+    "params": "classes",
+    "type": "drakon",
+    "items": {
+        "1": {
+            "type": "end"
+        },
+        "2": {
+            "type": "branch",
+            "branchId": 0,
+            "one": "7"
+        },
+        "3": {
+            "type": "action",
+            "one": "1",
+            "content": "return getSortedKeys(imports)"
+        },
+        "4": {
+            "type": "loopend",
+            "one": "3",
+            "content": ""
+        },
+        "5": {
+            "type": "loopbegin",
+            "one": "12",
+            "content": "name, cls; classes"
+        },
+        "6": {
+            "type": "question",
+            "one": "9",
+            "two": "4",
+            "flag1": 1,
+            "content": "manImports"
+        },
+        "7": {
+            "type": "action",
+            "one": "5",
+            "content": "imports = {}"
+        },
+        "8": {
+            "type": "loopend",
+            "one": "4",
+            "content": ""
+        },
+        "9": {
+            "type": "loopbegin",
+            "one": "10",
+            "content": "imp; manImports"
+        },
+        "10": {
+            "type": "action",
+            "one": "8",
+            "content": "imports[imp] = true"
+        },
+        "12": {
+            "type": "action",
+            "one": "6",
+            "content": "manImports = cls.manifest.imports"
+        }
+    }
+}

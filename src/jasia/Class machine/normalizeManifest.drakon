@@ -1,0 +1,65 @@
+{
+    "keywords": {
+        "function": false,
+        "machine": false,
+        "async": false,
+        "export": false,
+        "algoprop": false,
+        "lazy": false
+    },
+    "params": "manifest",
+    "type": "drakon",
+    "items": {
+        "1": {
+            "type": "end"
+        },
+        "2": {
+            "type": "branch",
+            "branchId": 0,
+            "one": "4"
+        },
+        "4": {
+            "type": "question",
+            "one": "6",
+            "two": "5",
+            "flag1": 1,
+            "content": "manifest.imports"
+        },
+        "5": {
+            "type": "action",
+            "one": "6",
+            "content": "manifest.imports = []"
+        },
+        "6": {
+            "type": "question",
+            "one": "8",
+            "two": "7",
+            "flag1": 1,
+            "content": "manifest.events"
+        },
+        "7": {
+            "type": "action",
+            "one": "8",
+            "two": "",
+            "content": "manifest.events = []"
+        },
+        "8": {
+            "type": "question",
+            "one": "10",
+            "two": "9",
+            "flag1": 1,
+            "content": "manifest.methods"
+        },
+        "9": {
+            "type": "action",
+            "one": "10",
+            "two": "",
+            "content": "manifest.methods = []"
+        },
+        "10": {
+            "type": "action",
+            "one": "1",
+            "content": "manifest.named = []"
+        }
+    }
+}

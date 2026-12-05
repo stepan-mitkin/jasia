@@ -1,0 +1,57 @@
+{
+    "keywords": {
+        "function": true
+    },
+    "params": "moduleName\nimports",
+    "type": "drakon",
+    "items": {
+        "1": {
+            "type": "end"
+        },
+        "2": {
+            "type": "branch",
+            "branchId": 0,
+            "one": "3"
+        },
+        "3": {
+            "type": "action",
+            "one": "4",
+            "content": "fun = createFunction(moduleName)"
+        },
+        "4": {
+            "type": "action",
+            "one": "6",
+            "content": "fun.params.push(\n    createIdentifier(\"runtime\")\n)"
+        },
+        "5": {
+            "type": "loopend",
+            "one": "9",
+            "content": ""
+        },
+        "6": {
+            "type": "loopbegin",
+            "one": "7",
+            "content": "imp; imports"
+        },
+        "7": {
+            "type": "action",
+            "one": "5",
+            "content": "fun.params.push(createIdentifier(imp))"
+        },
+        "8": {
+            "type": "action",
+            "one": "1",
+            "content": "return fun"
+        },
+        "9": {
+            "type": "action",
+            "one": "10",
+            "content": "unit = createDeclaration(\n    \"unit\",\n    createObjectExpression()\n)"
+        },
+        "10": {
+            "type": "action",
+            "one": "8",
+            "content": "fun.body.body.push(unit)"
+        }
+    }
+}
